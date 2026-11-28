@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Для Ноз</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Caveat:wght@500;600&family=Nunito:wght@400;600&family=Amiri:wght@400;700&display=swap">
+<style>
+:root{--bg:#12041a;--pk:#ff4fa3;--lt:#ffd1ea;--soft:#f0b6d8;--script:"Marck Script",cursive;--sans:"Nunito",system-ui,sans-serif;
+ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12041a}}
+:root[data-theme="dark"]{--bg:#12041a}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:radial-gradient(70% 40% at 80% 5%,rgba(255,79,163,.22),transparent 70%),radial-gradient(60% 30% at 10% 40%,rgba(150,60,200,.25),transparent 70%),linear-gradient(180deg,#1a0526,var(--bg) 60%,#0c0212) var(--bg);color:var(--lt);font-family:var(--sans);line-height:1.6;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:rgba(18,4,26,.92);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;display:flex;align-items:center;gap:1rem;padding:.6rem 1rem;background:rgba(18,4,26,.88);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,79,163,.25)}
+.brand{font-family:var(--script);font-size:1.5rem;white-space:nowrap}
+nav{display:flex;gap:.4rem;overflow-x:auto;flex:1;scrollbar-width:none}
+nav a{color:var(--lt);text-decoration:none;font-size:.9rem;padding:.3rem .8rem;border-radius:999px;white-space:nowrap}
+nav a:first-child{background:var(--pk);color:#2a0a3a;font-weight:600}
+button{font:inherit;cursor:pointer;color:var(--lt)}
+.neonbtn{background:rgba(255,79,163,.12);border:1.5px solid var(--pk);border-radius:999px;padding:.5rem 1.1rem;box-shadow:0 0 14px rgba(255,79,163,.5),inset 0 0 10px rgba(255,79,163,.25);white-space:nowrap;font-size:.9rem}
+.neonbtn:active{transform:scale(.95)}
+:focus-visible{outline:3px solid #ffd98a;outline-offset:3px}
+.neon{color:var(--lt);text-shadow:0 0 6px var(--pk),0 0 18px #ff2e93,0 0 38px #ff2e93}
+h1,h2,.script{font-family:var(--script);font-weight:400;margin:0}
+section{max-width:62rem;margin:0 auto;padding:3.5rem 1.2rem;text-align:center;position:relative}
+h2{font-size:clamp(2.2rem,8vw,3rem);line-height:1.1}
+.tag{color:var(--soft);margin:.3rem 0 1.6rem}
+.ar{font-family:"Amiri","Noto Naskh Arabic",serif;font-size:1.8rem;margin:0 0 .3rem;direction:rtl;line-height:1.8}
+.dua{max-width:36rem;margin:0 auto;border:1.5px solid var(--pk);border-radius:18px;padding:1.6rem 1.2rem;background:rgba(60,10,70,.45);box-shadow:0 0 18px rgba(255,79,163,.4)}
+.dua .ar{font-size:1.9rem;margin:1rem 0}.dua p{margin:.6rem 0}
+.hero{display:grid;gap:1rem;align-items:center;padding-top:2rem}
+.scene{width:100%;max-width:26rem;margin:0 auto;display:block}
+.tree{position:absolute;left:-1.5rem;top:0;width:8rem;opacity:.9;pointer-events:none}
+.hero h1{font-size:clamp(3.4rem,16vw,6rem);line-height:1}
+.hero p{max-width:24rem;margin:.8rem auto 1.4rem;font-size:1.05rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));text-align:center}
+.card{border:1.5px solid var(--pk);border-radius:16px;background:rgba(60,10,70,.45);box-shadow:0 0 14px rgba(255,79,163,.4),inset 0 0 14px rgba(255,79,163,.16);padding:1.1rem;cursor:pointer;transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.card b{display:block;font-size:1.6rem;line-height:1.2}
+.card h3{font-family:var(--script);font-weight:400;font-size:1.5rem;margin:.1rem 0}
+.card p{margin:0;font-size:.95rem;color:var(--soft)}
+.love{position:relative;width:min(22rem,90%);aspect-ratio:1/.92;margin:2rem auto 0}
+.love svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.love .script{position:absolute;inset:0;display:grid;place-items:center;transform:rotate(-9deg);font-size:clamp(2.2rem,10vw,3.2rem);line-height:1.1;padding:0 18%}
+.rose{position:absolute;font-size:2.2rem}
+.paper{max-width:34rem;margin:0 auto;background:linear-gradient(135deg,#ffc2dd,#ff9fc8);color:#5a1236;border-radius:6px;padding:1.6rem 1.5rem;transform:rotate(-1.8deg);text-align:left;font-family:"Caveat",cursive;font-size:1.45rem;line-height:1.35;box-shadow:0 0 30px rgba(255,79,163,.45)}
+.paper h2{font-size:2.2rem;text-align:center;margin-bottom:.6rem;color:#8a1456}
+.paper p{margin:.4rem 0}.paper .sg{text-align:right;font-size:1.2rem}
+#sur{min-height:3.5rem;margin-top:1.2rem;font-family:var(--script);font-size:1.5rem;color:#ffd98a}
+.beat{display:block;width:100%;max-width:40rem;margin:1rem auto 0}
+.meter{height:1.6rem;border-radius:999px;background:rgba(255,255,255,.1);overflow:hidden;margin:1.4rem auto .8rem;max-width:26rem;border:1px solid rgba(255,79,163,.45)}#fill{height:100%;width:8%;background:linear-gradient(90deg,#ff4fa3,#ffd98a);transition:width 2.4s cubic-bezier(.2,.8,.2,1);box-shadow:0 0 14px #ff4fa3}#pct{font-family:var(--script);font-size:2.4rem;color:#ffd98a;margin:0}
+.bl{font-size:3.4rem;line-height:1;margin:.6rem 0}
+.bm{height:1rem;max-width:20rem;margin:.6rem auto 1.2rem;border-radius:999px;background:rgba(255,255,255,.1);overflow:hidden;border:1px solid rgba(255,79,163,.45)}#bf{height:100%;width:0;background:linear-gradient(90deg,#ff9ccb,#ff2e5f);transition:width .5s}
+#cm{font-family:var(--script);font-size:1.6rem;min-height:5rem;max-width:28rem;margin:1rem auto 0;color:#ffd1ea}
+footer{text-align:center;padding:0 1rem 4rem;color:var(--soft)}
+.petal{position:fixed;top:-5vh;z-index:2;pointer-events:none;background:#ff7ab8;border-radius:70% 0 70% 0;opacity:.7;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(var(--dx),112vh) rotate(540deg)}}
+.heart{position:fixed;bottom:-2rem;pointer-events:none;animation:float linear forwards;z-index:12}
+@keyframes float{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+@keyframes pulse{50%{filter:drop-shadow(0 0 14px #ff4fa3)}}
+.love svg{animation:pulse 2.4s ease-in-out infinite}
+@media (min-width:760px){.hero{grid-template-columns:1fr 1fr}.tree{width:11rem}}
+@media (prefers-reduced-motion:reduce){.petal{display:none}.love svg{animation:none}.heart{animation-duration:.01s!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<span class="brand neon">Noz ♥</span>
+<nav>
+<a href="#home" data-t>Home</a><a href="#story" data-t>Our Story</a><a href="#why" data-t>Why You</a><a href="#letter" data-t>Letter</a><a href="#future" data-t>Future</a>
+</nav>
+<button class="neonbtn" id="lg" aria-label="Language">EN</button>
+</header>
+
+<section class="hero" id="home">
+<svg class="tree" viewBox="0 0 160 220" aria-hidden="true"><defs><filter id="sf"><feGaussianBlur stdDeviation="3"/></filter></defs><path d="M20 220C30 150 40 110 70 70M40 140C70 120 100 110 130 70" stroke="#1d0820" stroke-width="7" fill="none" stroke-linecap="round"/><g fill="#ff6fb0" opacity=".85" filter="url(#sf)"><circle cx="70" cy="60" r="34"/><circle cx="115" cy="75" r="28"/><circle cx="30" cy="85" r="26"/><circle cx="95" cy="35" r="24"/></g></svg>
+<svg class="scene" viewBox="0 0 420 400" aria-hidden="true">
+<defs><radialGradient id="mn" cx="40%" cy="35%"><stop offset="0" stop-color="#ffe3f1"/><stop offset=".6" stop-color="#ff9ccb"/><stop offset="1" stop-color="#e0559b"/></radialGradient>
+<filter id="gw" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<path filter="url(#gw)" fill="url(#mn)" d="M210 270C110 200 80 150 80 110C80 70 110 45 145 45C175 45 200 62 210 85C220 62 245 45 275 45C310 45 340 70 340 110C340 150 310 200 210 270Z"/>
+<g fill="#c4558f" opacity=".35"><circle cx="150" cy="95" r="14"/><circle cx="250" cy="120" r="18"/><circle cx="190" cy="160" r="10"/><circle cx="290" cy="85" r="9"/></g>
+<path fill="#12041a" d="M0 330C80 290 160 300 210 285C280 270 350 290 420 320L420 400L0 400Z"/>
+<path d="M350 28A24 24 0 1 0 374 62A19 19 0 1 1 350 28Z" fill="#ffd98a" opacity=".95"/><g fill="#ffd1ea"><circle cx="300" cy="30" r="2"/><circle cx="60" cy="40" r="1.8"/><circle cx="40" cy="120" r="1.5"/><circle cx="380" cy="130" r="2"/></g><g fill="#12041a"><path d="M172 292V272C172 250 190 238 210 238C230 238 248 250 248 272V292Z"/><rect x="209" y="222" width="2" height="18"/><rect x="146" y="236" width="10" height="58"/><path d="M144 236L151 218L158 236Z"/><rect x="264" y="236" width="10" height="58"/><path d="M262 236L269 218L276 236Z"/><path d="M118 296V282C118 270 142 270 142 282V296Z"/><path d="M278 296V282C278 270 302 270 302 282V296Z"/></g>
+</svg>
+<div>
+<p class="ar neon">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</p>
+<h1 class="neon" data-t>For My Noz</h1>
+<p class="script neon" style="font-size:1.6rem;margin:.2rem 0 0" data-t>My future naseeb, in shaa Allah</p>
+<p data-t>Some people enter your life unexpectedly… and somehow become the most special part of it.</p>
+<a href="#story" style="text-decoration:none"><button class="neonbtn" id="enter" data-t>Enter Our Story ↓</button></a>
+</div>
+</section>
+
+<section id="story">
+<h2 class="neon" data-t>Our Story</h2>
+<p class="tag" data-t>Maybe it wasn’t random… maybe it was written.</p>
+<div class="grid">
+<div class="card"><b>💗 01</b><h3 data-t>The Beginning</h3><p data-t>Somewhere between ordinary days and unexpected moments, you came into my life.</p></div>
+<div class="card"><b>💬 02</b><h3 data-t>The First Moments</h3><p data-t>Small conversations became big memories.</p></div>
+<div class="card"><b>♾️ 03</b><h3 data-t>What Comes Next?</h3><p data-t>In shaa Allah, the best part of our story is still ahead.</p></div>
+</div>
+</section>
+
+<section id="why">
+<h2 class="neon" data-t>Why You</h2>
+<p class="tag" data-t>There are a million reasons… but here are some</p>
+<div class="grid">
+<div class="card"><b>🌙</b><h3 data-t>Your Vibe</h3><p data-t>There’s something magical about you.</p></div>
+<div class="card"><b>😊</b><h3 data-t>Your Smile</h3><p data-t>MashaAllah, it lights up my world.</p></div>
+<div class="card"><b>✨</b><h3 data-t>Your Personality</h3><p data-t>You’re one of a kind.</p></div>
+<div class="card"><b>💗</b><h3 data-t>Just You</h3><p data-t>And that’s more than enough.</p></div>
+</div>
+<div class="love">
+<svg viewBox="0 0 200 180" aria-hidden="true"><path d="M100 172C20 112 4 74 4 48C4 22 24 6 50 6C72 6 90 16 100 34C110 16 128 6 150 6C176 6 196 22 196 48C196 74 180 112 100 172Z" fill="#1a0526" stroke="#ff4fa3" stroke-width="4"/></svg>
+<span class="script neon" data-t>I love you, Noz</span>
+<span class="rose" style="left:-6%;bottom:2%">🌹</span><span class="rose" style="right:-6%;bottom:-2%">🌹</span><span class="rose" style="right:2%;top:-4%">🌸</span>
+</div>
+</section>
+
+<section id="letter">
+<div class="paper">
+<h2 data-t>A Letter for You</h2>
+<p data-t>Dear Noz,</p>
+<p data-t>I don’t know what the future has written for us, but I know that meeting you became a beautiful part of my life.</p>
+<p data-t>I just want to enjoy every little moment, every conversation and every memory.</p>
+<p data-t>Maybe one day we’ll look back and smile at how everything started.</p>
+<p class="sg" data-t>From someone who is crazy about you ♡</p>
+</div>
+</section>
+
+<section id="meter">
+<h2 class="neon" data-t>How much do I love you?</h2>
+<button class="neonbtn" id="meterBtn" data-t>Let’s find out</button>
+<div class="meter" role="progressbar" aria-label="Love meter"><div id="fill"></div></div>
+<p id="pct">0%</p>
+</section>
+
+<section id="blush">
+<h2 class="neon" data-t>Blush test</h2>
+<p class="tag" data-t>Tap and try not to blush…</p>
+<div class="bl" id="face" aria-hidden="true">😊</div>
+<div class="bm"><div id="bf"></div></div>
+<button class="neonbtn" id="cmp" data-t>A compliment for you 💖</button>
+<p id="cm" aria-live="polite"></p>
+</section>
+
+<section id="future">
+<h2 class="neon" data-t>The Future</h2>
+<p class="tag" data-t>Our story isn’t finished… This is only the beginning.</p>
+<button class="neonbtn" id="open" data-t>Open Something Special ♡</button>
+<p id="sur" aria-live="polite"></p>
+<a class="neonbtn" style="display:inline-block;text-decoration:none;color:var(--lt);margin-top:1rem" href="https://youtu.be/ivrumxRUz_Y?si=xiQoCE0Z3mE7xFT6" target="_blank" rel="noopener" data-t>🎧 Listen to the nasheed</a>
+</section>
+
+<footer>
+<svg class="beat" viewBox="0 0 400 40" aria-hidden="true"><polyline points="0,20 150,20 165,20 175,4 185,36 195,10 205,20 400,20" fill="none" stroke="#ff4fa3" stroke-width="2" style="filter:drop-shadow(0 0 4px #ff4fa3)"/></svg>
+<p data-t>Made with ♥ for Noz</p>
+<p>© 2026 🐱</p>
+</footer>
+
+<script>
+var ts=[].slice.call(document.querySelectorAll("[data-t]")),
+EN=ts.map(function(e){return e.textContent}),
+RU=["Главная","Наша история","Почему ты","Письмо","Будущее",
+"Для моей Ноз","Моя судьба, ин ша Аллах","Некоторые люди появляются в твоей жизни неожиданно… и становятся самой особенной её частью.","Войти в нашу историю ↓",
+"Наша история","Может быть, это не случайность… может быть, это было предначертано.","Начало","Где-то между обычными днями и неожиданными моментами ты появилась в моей жизни.","Первые мгновения","Маленькие разговоры стали большими воспоминаниями.","Что дальше?","Ин ша Аллах, лучшее в нашей истории ещё впереди.",
+"Почему ты","Есть миллион причин… но вот некоторые","Твоя атмосфера","В тебе есть что-то волшебное.","Твоя улыбка","Машаллах, она освещает мой мир.","Твой характер","Ты одна такая.","Просто ты","И этого более чем достаточно.","Я люблю тебя, Ноз",
+"Письмо для тебя","Дорогая Ноз,","Я не знаю, что для нас написало будущее, но знаю, что встреча с тобой стала прекрасной частью моей жизни.","Я просто хочу наслаждаться каждым мгновением, каждым разговором и каждым воспоминанием.","Может быть, однажды мы оглянемся назад и улыбнёмся тому, как всё начиналось.","От того, кто без ума от тебя ♡","Как сильно я тебя люблю?","Давай проверим","Тест на румянец","Нажимай и постарайся не покраснеть…","Комплимент для тебя 💖",
+"Будущее","Наша история ещё не закончена… Это только начало.","Открой кое-что особенное ♡","🎧 Слушать нашид","Сделано с ♥ для Ноз"],
+L={en:{t:"For Noz",pause:"♪ Pause Music",sur:"Surprise! You are officially the cutest person in the galaxy. The cats have signed the paperwork 🐱🌌"},
+ru:{t:"Для Ноз",pause:"♪ Пауза",sur:"Сюрприз! Ты официально самый милый человек в галактике. Котики подписали документы 🐱🌌"}},
+lang="ru",playing=false,opened=false,sur=document.getElementById("sur");
+function apply(){
+  var a=lang==="ru"?RU:EN;
+  ts.forEach(function(e,k){e.textContent=a[k]});
+  document.documentElement.lang=lang;document.getElementById("lg").textContent=lang==="ru"?"EN":"РУ";document.title=L[lang].t;
+  
+  if(opened)sur.textContent=L[lang].sur;if(window.mdone)document.getElementById("pct").textContent=window.INF[lang];
+}
+function hearts(c,s){
+  for(var n=0;n<(c||16);n++){
+    var h=document.createElement("span");
+    h.className="heart";h.textContent=(s||["💖","💞"])[n%(s||["💖","💞"]).length];
+    h.style.left=Math.random()*95+"vw";h.style.fontSize=(1.2+Math.random()*1.5)+"rem";
+    h.style.animationDuration=(3+Math.random()*3)+"s";h.style.animationDelay=(Math.random()*.5)+"s";
+    document.body.appendChild(h);
+    setTimeout(function(el){el.remove()}.bind(null,h),7000);
+  }
+}
+document.getElementById("enter").addEventListener("click",function(){hearts()});
+document.getElementById("open").addEventListener("click",function(){opened=true;apply();hearts(24)});
+document.querySelectorAll(".card").forEach(function(c){c.addEventListener("click",function(){hearts(6)})});
+for(var p=0;p<16;p++){
+  var s=document.createElement("span"),w=8+Math.random()*8;
+  s.className="petal";s.style.left=Math.random()*100+"vw";s.style.width=w+"px";s.style.height=w*1.4+"px";
+  s.style.setProperty("--dx",(Math.random()*30-15)+"vw");
+  s.style.animationDuration=(9+Math.random()*9)+"s";s.style.animationDelay=(-Math.random()*14)+"s";
+  document.body.appendChild(s);
+}
+document.getElementById("lg").addEventListener("click",function(){lang=lang==="ru"?"en":"ru";apply()});
+window.CMP={en:["MashaAllah, you’re the most beautiful person I know.","Your smile is my favorite view in the world.","You make me want to be a better man.","I can’t stop smiling when I think about you.","I’m so lucky Allah put you in my life.","Even the moon is jealous of you.","You’re my favorite notification.","Okay, that’s enough… or is it?"],
+ru:["Машаллах, ты самая красивая из всех, кого я знаю.","Твоя улыбка — мой любимый вид на свете.","Рядом с тобой я хочу быть лучше.","Я не могу перестать улыбаться, когда думаю о тебе.","Мне так повезло, что Аллах послал тебя в мою жизнь.","Даже луна тебе завидует.","Ты моё любимое уведомление.","Всё, всё, хватит… или нет?"]};
+var bi=0,faces=["😊","☺️","🥰","😍","💖"];
+document.getElementById("cmp").addEventListener("click",function(){
+  var a=window.CMP[lang];
+  document.getElementById("cm").textContent=a[bi%a.length];bi++;
+  var lv=Math.min(bi*14,100);
+  document.getElementById("bf").style.width=lv+"%";
+  document.getElementById("face").textContent=faces[Math.min(Math.floor(lv/21),4)];
+  hearts(10);
+});
+window.INF={en:"∞ and beyond",ru:"∞ и даже больше"};window.mdone=false;
+document.getElementById("meterBtn").addEventListener("click",function(){
+  document.getElementById("fill").style.width="100%";hearts();
+  var n=0,pc=document.getElementById("pct"),t=setInterval(function(){
+    n+=4;
+    if(n>=100){clearInterval(t);window.mdone=true;pc.textContent=window.INF[lang];return}
+    pc.textContent=n+"%";
+  },90);
+});
+apply();
+</script>
+</body>
+</html>
